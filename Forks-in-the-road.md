@@ -11,7 +11,7 @@ Based on the available and selected content, and lots of gut feeling, we were ke
 # Exploration vectors
 We initially wanted to include an interactive timeline visualisation in our prototype, but very early we realised we would not be able to combine keyword, colour _and_ timeline exploration. So we opted to focus on colour and keywords. The reason we did this was partially because we had earlier decided to use Google Vision to do the colour extraction and we could then "at the same time" extract keywords. Also, we estimated that a wordcloud would be less time consuming to implement than an interactive timeline. 
 
-# Ignoring usability
+# Usability not a primary concern
 Our evaluation is very focused on the very [concept](http://www.digitalhumanities.org/dhq/vol/9/1/000205/000205.html) and principles of generous interfaces: 
 * Show first, don’t ask (provide rich overviews without search)
 * Provide samples and clues (using collection content)
@@ -20,7 +20,7 @@ Our evaluation is very focused on the very [concept](http://www.digitalhumanitie
 
 rather than testing whether the [10 heuristics of usability](https://www.nngroup.com/articles/ten-usability-heuristics/) are 100% followed or not. We know the prototype has a lot of usability issues.
 
-# Ignoring accessibility
+# Accessibility not a primary concent
 The prototype does not aim to meet the [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) AA guidelines. Or even the WCAG A guidelines. If we would ever make a real product rather than a prototype we would certainly aim for WCAG AA (actually as government funded organisations we have to).
 
 # Specific feature design and implementation choices
