@@ -1,0 +1,15 @@
+## Examples of generous interfaces
+[Exploring museum collections online: some background reading](https://lab.sciencemuseum.org.uk/exploring-museum-collections-online-some-background-reading-da5a332fa2f8)
+
+[Mitchell Whitelaw’s overview of generous UI](http://mtchl.net/)
+[Potsdam Urban Complexity Lab](https://uclab.fh-potsdam.de/vikus/)
+
+[Arts & Culture Experiments](https://experiments.withgoogle.com/arts-culture)
+
+## Literature about generous interfaces
+[Generous Interfaces for Digital Cultural Collections](http://www.digitalhumanities.org/dhq/vol/9/1/000205/000205.html)
+
+[Escaping the search box : developing digital interfaces that encourage exploration and discovery in cultural heritage collections](http://www.canberra.edu.au/researchrepository/items/d64a2233-4266-4019-be75-b2c44227eddd/1/)
+
+Potsdam Urban Complexity Lab, [various publications](https://uclab.fh-potsdam.de/publications/)
+
