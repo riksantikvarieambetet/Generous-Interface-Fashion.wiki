@@ -12,7 +12,7 @@ Based on the available and selected content, and lots of gut feeling, we were ke
 We initially wanted to include an interactive timeline visualisation in our prototype, but very early we realised we would not be able to combine keyword, colour _and_ timeline exploration. So we opted to focus on colour and keywords. The reason we did this was partially because we had earlier decided to use Google Vision to do the colour extraction and we could then "at the same time" extract keywords. Also, we estimated that a wordcloud would be less time consuming to implement than an interactive timeline. 
 
 # Ignoring usability
-Our evaluation is very focused on the very [concept](http://www.digitalhumanities.org/dhq/vol/9/1/000205/000205.html)and principles of generous interfaces: 
+Our evaluation is very focused on the very [concept](http://www.digitalhumanities.org/dhq/vol/9/1/000205/000205.html) and principles of generous interfaces: 
 * Show first, don’t ask (provide rich overviews without search)
 * Provide samples and clues (using collection content)
 * Show relationships (between collection features)
@@ -25,8 +25,9 @@ The prototype does not aim to meet the [WCAG](https://www.w3.org/WAI/standards-g
 
 # Specific feature design and implementation choices
 
-* Should we let the user choose between 10s of thousands of colour nuances or a smaller palette of generalised colours? At first we though the first and even spent a lot of time building an interactive colour picker. But after some user testing and deliberation we switched directions and adodpted CSS3 colours and a much simpler histogram style colour picker 
-* Should we have a very image centric image wall/result grid with no metadata displayed at all? Or a grid that shows some selected metadata (keywords, colours)? We've actually built both and will test both.
+* Should we alow the user to make vert precise colour choices or let them choose from a a smaller palette of generalised colours? At first we though the first and even spent a lot of time building an interactive colour picker. But after some user testing and deliberation we switched directions and adodpted CSS3 colours and a much simpler histogram style colour picker 
+* Should we have a very image centric image wall/result grid with no metadata displayed at all? Or a grid that shows some selected metadata (keywords, colours)? We've actually built both and will test both, but our aim is to select just one of them.
+* Should adding colours to explore be an AND between the colours or an OR? We tried both and have opted for AND on the principle that filtering should always narrow results, not widen them.
 * We thought it was a good idea to let users A. Save and name their saved colour palettes, and B. Select from pre-created and named colour palettes like "Autumn", "Rococo", "80s neon", etc. Some of use still like the idea but we don't have the time to make a good implementation
 
 
