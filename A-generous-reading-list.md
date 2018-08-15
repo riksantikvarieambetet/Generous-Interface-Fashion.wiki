@@ -1,3 +1,5 @@
+Some of the stuff we've read and been inspired by.
+
 ## Examples of generous interfaces
 [Exploring museum collections online: some background reading](https://lab.sciencemuseum.org.uk/exploring-museum-collections-online-some-background-reading-da5a332fa2f8)
 
