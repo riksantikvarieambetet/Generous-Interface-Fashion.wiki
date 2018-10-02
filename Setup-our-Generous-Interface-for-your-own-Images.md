@@ -16,8 +16,8 @@ To complete this guide you should be familiar with the command line and how to u
 
 ### Service Requirements
 
-* An Europeana API key.
-* An billing enabled Google service account with Google Vision access enabled and a service account file.
+* A Europeana API key.
+* A billing enabled Google service account with Google Vision access enabled and a service account file.
 
 ## Installing and Running the Default Application
 
@@ -29,9 +29,9 @@ Open your terminal in a directory of your choose.  Start by downloading the appl
 git clone https://github.com/riksantikvarieambetet/Generous-Interface-Fashion.git && cd Generous-Interface-Fashion/app
 ```
 
-You now have a directory called "Generous-Interface-Fashion" and within it two other directory, lets stick to the one named "app" for now.
+You now have a directory called "Generous-Interface-Fashion" and within it two other directories, lets stick to the one named "app" for now.
 
-In your open terminal we should now install the tool Vue-CLI(this guide will only use it behind the scenes): 
+In your open terminal we should now install the tool Vue-CLI (this guide will only use it behind the scenes): 
 
 ```bash
 npm install -g @vue/cli
@@ -43,22 +43,24 @@ With this tool installed we can now install the application itself by running th
 npm install
 ```
 
-This might take a while but once done we can start the application:
+This might take a while, but once done we can start the application:
 
 ```bash
 npm run serve
 ```
 
-After a while your default web browser should open [http://127.0.0.1:8080/](http://127.0.0.1:8080/) if not just visit the URL once your terminal indicates that the application is running. That's it.
+After a while your default web browser should open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). If not just visit the URL once your terminal indicates that the application is running. That's it!
 
 ## Modifying the Application
 
-Now we can do some basic modification, to the app itself. Leave the terminal running as it is.
+Now we can do some basic modifications, to the app itself. Leave the terminal running as it is.
 
-Lets start by replacing the logo in the top left corner. 
+### Changing the logo
+Let's start by replacing the logo in the top left corner. 
 
-You should open the file `/app/src/main.js` in your favorite text editor. The logo is controlled with a link defined [on line 17](https://github.com/riksantikvarieambetet/Generous-Interface-Fashion/blob/master/app/src/main.js#L17) just change the URL to the location of your logo. Note that a logo 90x90 pixels is known to work well. Once you the file the terminal will indicate that it's restarting the application. Your browser should automatically refresh(if not do it manually). The new logo should now have replaced the old placeholder.
+You should open the file `/app/src/main.js` in your favorite text editor. The logo is controlled with a link defined [on line 17](https://github.com/riksantikvarieambetet/Generous-Interface-Fashion/blob/master/app/src/main.js#L17). Just change the URL to the location of your logo. Note that a logo 90x90 pixels is known to work well. Once you have changed to your own logo, the terminal will indicate that it's restarting the application. Your browser should automatically refresh(if not do it manually). The new logo should now have replaced the old placeholder.
 
+### Localisation
 By the way if you wish to disable Swedish language support you do that in the same file, just remove [line 21-23](https://github.com/riksantikvarieambetet/Generous-Interface-Fashion/blob/master/app/src/main.js#L20-L23).
 
 Now we can go ahead and edit the application description and other text content. Open the file `/app/src/i18n.js`, in this file you will find all text used within the application that does not origin from the content/Europeana. If you disabled Swedish you can just ignore those texts. Go ahead and edit some of the text and save the file to trigger the application to restart as described earlier. The changes should appear.
@@ -99,7 +101,7 @@ Now we can install the application itself:
 pipenv --python 3 && pipenv install
 ```
 
-Now you should be able to run the application but first lets configure the application to target your content.
+Now you should be able to run the application, but first lets configure the application to target your content.
 
 Open up the file named data-generator.py and pay attention to the parts that looks at the following:
 
@@ -108,14 +110,14 @@ for item in islice(search.generic_query_generator('qf=DATA_PROVIDER%3A"Världsku
     unprocessed_items.append(ItemStorage('none', 'none', item))
 ```
 
-There should be five parts like this one. These defines Europeana queries and the item limit. The example above uses the search query `qf=DATA_PROVIDER%3A"Världskulturmuseet"&query=dräkt+OR+textil+OR+smycke` and limits the number of results to 1000. By stacking parts like the following you can target multiply Europeana queries at the same time.  Lets replace the five default queries with my art nouveau example:
+There should be five parts like this one. These define Europeana queries and the item limit. The example above uses the search query `qf=DATA_PROVIDER%3A"Världskulturmuseet"&query=dräkt+OR+textil+OR+smycke` and limits the number of results to 1000. By stacking parts like the following you can target multiply Europeana queries at the same time.  Lets replace the five default queries with my art nouveau example:
 
 ```python
 for item in islice(search.generic_query_generator('&query="art+nouveau"+AND+what%3Aposter&reusability=open&reusability=restricted&thumbnail=true'), 1000):
     unprocessed_items.append(ItemStorage('none', 'none', item))
 ```
 
-You can modify the limit of items but we have not tested the application with a total number of items above 5000. Go ahead and save the files.
+You can modify the limit of items, but we have not tested the application with a higher number of items than 5000. Go ahead and save the files.
 
 Now we can run the application. From within the data directory type or copy the following into your terminal:
 
@@ -125,4 +127,4 @@ pipenv run python data-generator.py
 
 You will now be prompted for your Europeana API key and the absolute path to your Google Service Account JSON file. Once entered the application will start the process of harvesting your content. This might take a while.
 
-Once done you will find a file named data.json in the data directory. Such a file does also exist in your app directory(`app/public`). To replace the content within the app just replace the old file with the new one. Go ahead and reload the application and the new content should be there. All filters should also work as expected and visualize the data for your content.
+Once done you will find a file named data.json in the data directory. Such a file also exists in your app directory (`app/public`). To replace the content within the app just replace the old file with the new one. Go ahead and reload the application and the new content should be there. All filters should also work as expected and visualize the data for your content.
