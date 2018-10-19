@@ -1,4 +1,4 @@
-Generous Interface Evaluation & Prototype
+# Generous Interface Evaluation & Prototype
 
 ![Screenshot of the prototype](https://raw.githubusercontent.com/riksantikvarieambetet/Generous-Interface-Fashion/master/documentation/screenshot.jpg)
 
