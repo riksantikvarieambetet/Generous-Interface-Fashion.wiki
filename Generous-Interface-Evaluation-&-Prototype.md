@@ -1,5 +1,3 @@
-# Generous Interface Evaluation & Prototype
-
 ![Screenshot of the prototype](https://raw.githubusercontent.com/riksantikvarieambetet/Generous-Interface-Fashion/master/documentation/screenshot.jpg)
 
 Documenting the prototype and process of our Evaluation of Generous Interfaces. An English selection as most of what we've written is in Swedish.
