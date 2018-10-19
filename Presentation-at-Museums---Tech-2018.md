@@ -1,5 +1,7 @@
 This was presented at the Museums+Tech conference in London on October 19th, 2018.
 
+[PDF version](https://github.com/riksantikvarieambetet/Generous-Interface-Fashion/raw/master/documentation/mcg_slides.pdf)
+
 ![slide 1](https://raw.githubusercontent.com/riksantikvarieambetet/Generous-Interface-Fashion/master/documentation/mcg_slides/mcg_slides.001.jpeg)
 
 ![slide 2](https://raw.githubusercontent.com/riksantikvarieambetet/Generous-Interface-Fashion/master/documentation/mcg_slides/mcg_slides.002.jpeg)
