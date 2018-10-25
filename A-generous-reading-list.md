@@ -8,7 +8,7 @@ Some of the stuff we've read and been inspired by.
 
 [Arts & Culture Experiments](https://experiments.withgoogle.com/arts-culture)
 
-[VIKUS open source generous interface ](https://vikusviewer.fh-potsdam.de/)
+[VIKUS Viewer, open source generous interface ](https://vikusviewer.fh-potsdam.de/)
 
 ## Literature about generous interfaces
 [Generous Interfaces for Digital Cultural Collections](http://www.digitalhumanities.org/dhq/vol/9/1/000205/000205.html)
