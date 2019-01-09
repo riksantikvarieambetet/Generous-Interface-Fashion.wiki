@@ -4,6 +4,7 @@ Some of the stuff we've read and been inspired by.
 [Exploring museum collections online: some background reading](https://lab.sciencemuseum.org.uk/exploring-museum-collections-online-some-background-reading-da5a332fa2f8)
 
 [Mitchell Whitelaw’s overview of generous UI](http://mtchl.net/)
+
 [Potsdam Urban Complexity Lab](https://uclab.fh-potsdam.de/vikus/)
 
 [Arts & Culture Experiments](https://experiments.withgoogle.com/arts-culture)
