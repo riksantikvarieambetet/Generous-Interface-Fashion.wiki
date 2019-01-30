@@ -18,3 +18,5 @@ Some of the stuff we've read and been inspired by.
 
 Potsdam Urban Complexity Lab, [various publications](https://uclab.fh-potsdam.de/publications/)
 
+Remaking Collections, [collection of articles](https://olh.openlibhums.org/collections/special/remaking-collections/)
+
