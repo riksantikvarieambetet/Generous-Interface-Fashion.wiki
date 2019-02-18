@@ -1,1 +1,1 @@
-Lorem ipsum
+I [denna rapport](https://github.com/riksantikvarieambetet/Generous-Interface-Fashion/blob/master/Anv%C3%A4ndartest%20av%20den%20f%C3%B6rsta%20egenutvecklade%20prototypen%2C%20rapport%2C%20extern%20version.pdf) finner de resultaten av våra användartest och heuristiska utvärdering.
