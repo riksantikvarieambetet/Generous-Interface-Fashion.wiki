@@ -20,3 +20,7 @@ Potsdam Urban Complexity Lab, [various publications](https://uclab.fh-potsdam.de
 
 Remaking Collections, [collection of articles](https://olh.openlibhums.org/collections/special/remaking-collections/)
 
+[EuropeanaTech Insight #11, themed issue on generous interfaces](https://pro.europeana.eu/page/issue-11-generous-interfaces)
+
+[K-blog series on our evaluation of generous interfaces ](http://www.k-blogg.se/tag/generosa-anvandargranssnitt/)
+
