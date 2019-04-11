@@ -1,0 +1,1 @@
+You can find the [slides here](https://docs.google.com/presentation/d/1Og0AUbZIT2YGLpzjqyVFOSb4g7-jNUrriKSBOmd7AdA/edit?usp=sharing).
